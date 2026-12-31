@@ -1,0 +1,250 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_room.py"
+ },
+ "extensionsUsed": [
+  "KHR_materials_emissive_strength"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "ROOM_Cushion_Blue_01"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ROOM_Cushion_Blue_01",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "material": 0,
+     "indices": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "material": 1,
+     "indices": 7
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "MAT_Room_stripes_blue",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 1
+    }
+   },
+   "normalTexture": {
+    "index": 0
+   }
+  },
+  {
+   "name": "MAT_Room_white",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.5,
+    "baseColorFactor": [
+     0.9647,
+     0.9047,
+     0.8388,
+     1
+    ]
+   },
+   "normalTexture": {
+    "index": 2
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "images": [
+  {
+   "uri": "textures/cloth_stripes_blue_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_stripes_blue_n.png"
+  },
+  {
+   "uri": "textures/cloth_stripes_blue.png",
+   "mimeType": "image/png",
+   "name": "cloth_stripes_blue.png"
+  },
+  {
+   "uri": "textures/paint_n.png",
+   "mimeType": "image/png",
+   "name": "paint_n.png"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1348,
+   "type": "VEC3",
+   "min": [
+    -0.5,
+    -0.5,
+    -0.15
+   ],
+   "max": [
+    0.5,
+    0.5,
+    0.15
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 1348,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 1348,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 7128,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 549,
+   "type": "VEC3",
+   "min": [
+    -0.51079,
+    -0.511,
+    -0.011
+   ],
+   "max": [
+    0.51079,
+    0.511,
+    0.011
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 549,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 549,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5125,
+   "count": 2880,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 16176,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 16176,
+   "byteLength": 16176,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 32352,
+   "byteLength": 10784,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 43136,
+   "byteLength": 28512,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 71648,
+   "byteLength": 6588,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 78236,
+   "byteLength": 6588,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 84824,
+   "byteLength": 4392,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 89216,
+   "byteLength": 11520,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "ROOM_Cushion_Blue_01.bin",
+   "byteLength": 100736
+  }
+ ]
+}

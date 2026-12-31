@@ -1,0 +1,157 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_room.py"
+ },
+ "extensionsUsed": [
+  "KHR_materials_emissive_strength"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "ROOM_Cube_Flowers_01"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ROOM_Cube_Flowers_01",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "material": 0,
+     "indices": 3
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "MAT_Room_flowers_blue",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 1
+    }
+   },
+   "normalTexture": {
+    "index": 0
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  }
+ ],
+ "images": [
+  {
+   "uri": "textures/cloth_flowers_blue_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_flowers_blue_n.png"
+  },
+  {
+   "uri": "textures/cloth_flowers_blue.png",
+   "mimeType": "image/png",
+   "name": "cloth_flowers_blue.png"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 840,
+   "type": "VEC3",
+   "min": [
+    -0.2,
+    0.0,
+    -0.2
+   ],
+   "max": [
+    0.2,
+    0.4,
+    0.2
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 840,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 840,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 4356,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 10080,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 10080,
+   "byteLength": 10080,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 20160,
+   "byteLength": 6720,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 26880,
+   "byteLength": 17424,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "ROOM_Cube_Flowers_01.bin",
+   "byteLength": 44304
+  }
+ ]
+}

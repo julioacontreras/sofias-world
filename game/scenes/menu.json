@@ -1,0 +1,1342 @@
+{
+ "format_version": 1,
+ "name": "Menu",
+ "entities": [
+  {
+   "id": "sun",
+   "transform": {
+    "rotation": [
+     -60,
+     20,
+     0
+    ]
+   },
+   "light": {
+    "type": "directional",
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "intensity": 0,
+    "casts_shadows": false
+   }
+  },
+  {
+   "id": "sky",
+   "environment": {
+    "hdri": "models/world/room_light.hdr",
+    "exposure": -2.9,
+    "fog": {
+     "density": 0.068,
+     "anisotropy": 0.2,
+     "height": 10,
+     "ambient": 0,
+     "range": 7
+    }
+   }
+  },
+  {
+   "id": "moonlight",
+   "transform": {
+    "position": [
+     3.27,
+     3.06,
+     0.46
+    ],
+    "rotation": [
+     -24,
+     96,
+     0
+    ]
+   },
+   "light": {
+    "type": "spot",
+    "color": [
+     0.62,
+     0.78,
+     1
+    ],
+    "intensity": 9000,
+    "range": 14,
+    "inner_cone": 1,
+    "outer_cone": 7.2,
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "camera",
+   "transform": {
+    "position": [
+     -2.35,
+     1.42,
+     4.15
+    ],
+    "rotation": [
+     -12.6,
+     -13,
+     0
+    ]
+   },
+   "camera": {
+    "fov": 37,
+    "near": 0.05,
+    "far": 50
+   },
+   "script": {
+    "path": "scripts/menu.lua",
+    "properties": {
+     "scene": "scenes/dream_world.json"
+    }
+   }
+  },
+  {
+   "id": "room_shell",
+   "transform": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Shell_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "room_garden",
+   "transform": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Garden_01.gltf",
+    "casts_shadows": false
+   }
+  },
+  {
+   "id": "room_curtains",
+   "transform": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Curtains_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "room_rug",
+   "transform": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Rug_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "room_bed",
+   "transform": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Bed_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "quilt",
+   "transform": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Quilt_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "girl",
+   "transform": {
+    "position": [
+     -1.06,
+     0.46,
+     0.9
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.3,
+     1.3,
+     1.3
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/girl.glb",
+    "casts_shadows": true
+   },
+   "animator": {
+    "clip": "sleep"
+   }
+  },
+  {
+   "id": "teddy",
+   "transform": {
+    "position": [
+     -0.68,
+     0.47500000000000003,
+     1.28
+    ],
+    "rotation": [
+     0,
+     -24,
+     0
+    ],
+    "scale": [
+     0.13,
+     0.13,
+     0.13
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/bear.glb",
+    "casts_shadows": true
+   },
+   "animator": {
+    "clip": "sit"
+   }
+  },
+  {
+   "id": "pillow_blue",
+   "transform": {
+    "position": [
+     -0.36,
+     0.67,
+     0.96
+    ],
+    "rotation": [
+     -22,
+     -90,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Pillow_Blue_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "pillow_cloud",
+   "transform": {
+    "position": [
+     -0.6,
+     0.45,
+     1.0
+    ],
+    "rotation": [
+     0,
+     70,
+     0
+    ],
+    "scale": [
+     0.19,
+     0.12,
+     0.2
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ATM_Cloud_Cotton_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "chest",
+   "transform": {
+    "position": [
+     -3.35,
+     0,
+     0.42
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Chest_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "mountain",
+   "transform": {
+    "position": [
+     -3.72,
+     0.52,
+     0.3
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.8,
+     0.8,
+     0.8
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Mountain_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "windmill",
+   "transform": {
+    "position": [
+     -3.12,
+     0.52,
+     0.46
+    ],
+    "rotation": [
+     0,
+     12,
+     0
+    ],
+    "scale": [
+     0.115,
+     0.115,
+     0.115
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/MEC_Windmill_Body_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "windmill_sails",
+   "transform": {
+    "position": [
+     -3.07975,
+     0.9857500000000001,
+     0.6474500000000001
+    ],
+    "rotation": [
+     0,
+     12,
+     12
+    ],
+    "scale": [
+     0.115,
+     0.115,
+     0.115
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/MEC_Windmill_Sails_01.gltf",
+    "casts_shadows": true
+   },
+   "script": {
+    "path": "scripts/spin.lua",
+    "properties": {
+     "speed": 9
+    }
+   }
+  },
+  {
+   "id": "chest_castle",
+   "transform": {
+    "position": [
+     -1.62,
+     0,
+     0.3
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.95,
+     1.2,
+     0.8
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Chest_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "castle",
+   "transform": {
+    "position": [
+     -1.72,
+     0.624,
+     0.3
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Castle_Blocks_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "cushion_yellow",
+   "transform": {
+    "position": [
+     -2.2,
+     0.36,
+     0.2
+    ],
+    "rotation": [
+     -10,
+     0,
+     0
+    ],
+    "scale": [
+     0.75,
+     0.75,
+     0.75
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Cushion_Yellow_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "cushion_stripes",
+   "transform": {
+    "position": [
+     -2.12,
+     0.28,
+     0.5
+    ],
+    "rotation": [
+     -20,
+     0,
+     8
+    ],
+    "scale": [
+     0.72,
+     0.72,
+     0.72
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Cushion_Blue_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "cushion_yellow_2",
+   "transform": {
+    "position": [
+     -1.8,
+     0.27,
+     0.66
+    ],
+    "rotation": [
+     -20,
+     0,
+     20
+    ],
+    "scale": [
+     0.6,
+     0.6,
+     0.6
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Cushion_Yellow_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "pouf_big",
+   "transform": {
+    "position": [
+     -3.12,
+     0,
+     1.3
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Pouf_Big_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "block_1",
+   "transform": {
+    "position": [
+     -3.15,
+     0.29,
+     1.36
+    ],
+    "rotation": [
+     0,
+     14,
+     0
+    ],
+    "scale": [
+     0.33,
+     0.33,
+     0.33
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Block_Letter_B.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "block_2",
+   "transform": {
+    "position": [
+     -2.89,
+     0.29,
+     1.37
+    ],
+    "rotation": [
+     0,
+     -12,
+     0
+    ],
+    "scale": [
+     0.33,
+     0.33,
+     0.33
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Block_Number_8.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "block_3",
+   "transform": {
+    "position": [
+     -3.02,
+     0.49,
+     1.36
+    ],
+    "rotation": [
+     0,
+     6,
+     0
+    ],
+    "scale": [
+     0.33,
+     0.33,
+     0.33
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Block_Letter_A.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "pouf_small",
+   "transform": {
+    "position": [
+     -2.52,
+     0.02,
+     1.7
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Pouf_Small_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "cube_flowers",
+   "transform": {
+    "position": [
+     -3.0,
+     0,
+     1.98
+    ],
+    "rotation": [
+     0,
+     14,
+     0
+    ],
+    "scale": [
+     0.72,
+     0.72,
+     0.72
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Cube_Flowers_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "block_4",
+   "transform": {
+    "position": [
+     -2.72,
+     0,
+     2.02
+    ],
+    "rotation": [
+     0,
+     -14,
+     0
+    ],
+    "scale": [
+     0.3,
+     0.3,
+     0.3
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Block_Letter_A.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "block_5",
+   "transform": {
+    "position": [
+     -2.5,
+     0,
+     2.06
+    ],
+    "rotation": [
+     0,
+     12,
+     0
+    ],
+    "scale": [
+     0.3,
+     0.3,
+     0.3
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Block_Letter_B.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "cube_1",
+   "transform": {
+    "position": [
+     -3.72,
+     0.52,
+     0.62
+    ],
+    "rotation": [
+     0,
+     10,
+     0
+    ],
+    "scale": [
+     0.23,
+     0.23,
+     0.23
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Cube_Pink.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "cube_2",
+   "transform": {
+    "position": [
+     -3.58,
+     0.52,
+     0.58
+    ],
+    "rotation": [
+     0,
+     -8,
+     0
+    ],
+    "scale": [
+     0.23,
+     0.23,
+     0.23
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Cube_Wood.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "cube_3",
+   "transform": {
+    "position": [
+     -3.52,
+     0.52,
+     0.66
+    ],
+    "rotation": [
+     0,
+     20,
+     0
+    ],
+    "scale": [
+     0.23,
+     0.23,
+     0.23
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Cube_Yellow.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "cube_4",
+   "transform": {
+    "position": [
+     -3.34,
+     0.52,
+     0.62
+    ],
+    "rotation": [
+     0,
+     5,
+     0
+    ],
+    "scale": [
+     0.23,
+     0.23,
+     0.23
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Cube_Pink.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "nightstand",
+   "transform": {
+    "position": [
+     -0.26,
+     0,
+     1.78
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Nightstand_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "lamp",
+   "transform": {
+    "position": [
+     -0.2,
+     0.62,
+     1.82
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Lamp_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "flame",
+   "transform": {
+    "position": [
+     -0.2,
+     0.62,
+     1.82
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Flame_01.gltf",
+    "casts_shadows": false
+   }
+  },
+  {
+   "id": "block_lamp",
+   "transform": {
+    "position": [
+     -0.4,
+     0.62,
+     1.66
+    ],
+    "rotation": [
+     0,
+     -60,
+     0
+    ],
+    "scale": [
+     0.15,
+     0.15,
+     0.15
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Block_Letter_A.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "bunting_1",
+   "transform": {
+    "position": [
+     -3.98,
+     1.72,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     14
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Bunting_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "bunting_2",
+   "transform": {
+    "position": [
+     -2.05,
+     2.1,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     -8
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ROOM_Bunting_02.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "cloud_1",
+   "transform": {
+    "position": [
+     -2.75,
+     1.55,
+     0.14
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.155,
+     0.17,
+     0.11
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ATM_Cloud_Cotton_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "cloud_2",
+   "transform": {
+    "position": [
+     -1.98,
+     1.42,
+     0.14
+    ],
+    "rotation": [
+     0,
+     180,
+     0
+    ],
+    "scale": [
+     0.185,
+     0.2,
+     0.12
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/ATM_Cloud_Cotton_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "star_bed_3",
+   "transform": {
+    "position": [
+     -0.225,
+     0.895,
+     0.7899999999999999
+    ],
+    "rotation": [
+     0,
+     -90,
+     0
+    ],
+    "scale": [
+     0.15,
+     0.15,
+     0.15
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Star_Golden_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "star_bed_20",
+   "transform": {
+    "position": [
+     -0.225,
+     0.9199999999999999,
+     0.96
+    ],
+    "rotation": [
+     0,
+     -90,
+     0
+    ],
+    "scale": [
+     0.22,
+     0.22,
+     0.22
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Star_Golden_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "star_bed_37",
+   "transform": {
+    "position": [
+     -0.225,
+     0.895,
+     1.13
+    ],
+    "rotation": [
+     0,
+     -90,
+     0
+    ],
+    "scale": [
+     0.15,
+     0.15,
+     0.15
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Star_Golden_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "quilt_button_pink",
+   "transform": {
+    "position": [
+     -1.379,
+     0.6571,
+     1.0281
+    ],
+    "rotation": [
+     24.97,
+     -29.21,
+     0
+    ],
+    "scale": [
+     0.2,
+     0.2,
+     0.2
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Button_Pink.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "quilt_button_mint",
+   "transform": {
+    "position": [
+     -1.922,
+     0.4742,
+     0.9559
+    ],
+    "rotation": [
+     48.2,
+     -90.48,
+     0
+    ],
+    "scale": [
+     0.2,
+     0.2,
+     0.2
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Button_Mint.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "quilt_star_1",
+   "transform": {
+    "position": [
+     -1.1441605,
+     0.5243275,
+     1.3646414999999998
+    ],
+    "rotation": [
+     -51.77,
+     -18.08,
+     15
+    ],
+    "scale": [
+     0.17,
+     0.17,
+     0.17
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Star_Golden_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "quilt_star_2",
+   "transform": {
+    "position": [
+     -1.4885514999999998,
+     0.332655,
+     1.5237239999999999
+    ],
+    "rotation": [
+     -9.85,
+     1.73,
+     15
+    ],
+    "scale": [
+     0.17,
+     0.17,
+     0.17
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Star_Golden_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "quilt_star_3",
+   "transform": {
+    "position": [
+     -2.018447,
+     0.2905165,
+     0.8669775000000001
+    ],
+    "rotation": [
+     0.96,
+     -98.31,
+     15
+    ],
+    "scale": [
+     0.17,
+     0.17,
+     0.17
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Star_Golden_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "quilt_star_4",
+   "transform": {
+    "position": [
+     -2.0425345000000004,
+     0.2646135,
+     1.5700115
+    ],
+    "rotation": [
+     -22.5,
+     3.3,
+     15
+    ],
+    "scale": [
+     0.17,
+     0.17,
+     0.17
+    ]
+   },
+   "mesh_renderer": {
+    "model": "models/world/PRP_Star_Golden_01.gltf",
+    "casts_shadows": true
+   }
+  },
+  {
+   "id": "light_lamp",
+   "transform": {
+    "position": [
+     -0.24,
+     0.72,
+     1.82
+    ]
+   },
+   "light": {
+    "type": "point",
+    "color": [
+     1,
+     0.62,
+     0.3
+    ],
+    "intensity": 3.6,
+    "range": 2.2,
+    "casts_shadows": false
+   }
+  },
+  {
+   "id": "light_cloud_1",
+   "transform": {
+    "position": [
+     -2.75,
+     1.32,
+     0.4
+    ]
+   },
+   "light": {
+    "type": "point",
+    "color": [
+     1,
+     0.82,
+     0.6
+    ],
+    "intensity": 1.3,
+    "range": 1.5,
+    "casts_shadows": false
+   }
+  },
+  {
+   "id": "light_cloud_2",
+   "transform": {
+    "position": [
+     -1.98,
+     1.2,
+     0.4
+    ]
+   },
+   "light": {
+    "type": "point",
+    "color": [
+     1,
+     0.82,
+     0.6
+    ],
+    "intensity": 1.3,
+    "range": 1.5,
+    "casts_shadows": false
+   }
+  },
+  {
+   "id": "light_fill",
+   "transform": {
+    "position": [
+     -2.2,
+     2.2,
+     3.0
+    ]
+   },
+   "light": {
+    "type": "point",
+    "color": [
+     0.7,
+     0.72,
+     1
+    ],
+    "intensity": 1.5,
+    "range": 7,
+    "casts_shadows": false
+   }
+  }
+ ]
+}

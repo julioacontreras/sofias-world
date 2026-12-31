@@ -1,0 +1,215 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_gate.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "PRP_Puzzle_Box_A"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "PRP_Puzzle_Box_A",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 3,
+      "NORMAL": 4,
+      "TEXCOORD_0": 5
+     },
+     "material": 1
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "MAT_Gate_wood",
+   "doubleSided": true,
+   "normalTexture": {
+    "index": 1
+   },
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.72,
+    "baseColorTexture": {
+     "index": 0
+    }
+   }
+  },
+  {
+   "name": "MAT_Gate_pink",
+   "doubleSided": true,
+   "normalTexture": {
+    "index": 2
+   },
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.62,
+    "baseColorFactor": [
+     0.8146,
+     0.2215,
+     0.3247,
+     1
+    ]
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "images": [
+  {
+   "uri": "textures/wood.png",
+   "mimeType": "image/png",
+   "name": "wood.png"
+  },
+  {
+   "uri": "textures/wood_n.png",
+   "mimeType": "image/png",
+   "name": "wood_n.png"
+  },
+  {
+   "uri": "textures/paint_n.png",
+   "mimeType": "image/png",
+   "name": "paint_n.png"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 3204,
+   "type": "VEC3",
+   "min": [
+    -0.312000036239624,
+    0.017999999225139618,
+    -0.3120000660419464
+   ],
+   "max": [
+    0.312000036239624,
+    0.612000048160553,
+    0.312000036239624
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 3204,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 3204,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5126,
+   "count": 540,
+   "type": "VEC3",
+   "min": [
+    -0.309,
+    0.15,
+    -0.309
+   ],
+   "max": [
+    0.309,
+    0.609,
+    0.309
+   ]
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 540,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 540,
+   "type": "VEC2"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 38448,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 38448,
+   "byteLength": 38448,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 76896,
+   "byteLength": 25632,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 102528,
+   "byteLength": 6480,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 109008,
+   "byteLength": 6480,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 115488,
+   "byteLength": 4320,
+   "target": 34962
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "PRP_Puzzle_Box_A.bin",
+   "byteLength": 119808
+  }
+ ]
+}

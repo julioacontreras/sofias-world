@@ -1,0 +1,262 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_room.py"
+ },
+ "extensionsUsed": [
+  "KHR_materials_emissive_strength"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "ROOM_Curtains_01"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ROOM_Curtains_01",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "material": 0,
+     "indices": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "material": 1,
+     "indices": 7
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "MAT_Room_curtain",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     0.9301,
+     0.624,
+     0.5776,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 1
+    }
+   },
+   "normalTexture": {
+    "index": 0
+   }
+  },
+  {
+   "name": "MAT_Room_wood",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.6,
+    "baseColorFactor": [
+     0.8963,
+     0.6939,
+     0.4793,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 3
+    }
+   },
+   "normalTexture": {
+    "index": 2
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  }
+ ],
+ "images": [
+  {
+   "uri": "textures/cloth_plain_cream_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_plain_cream_n.png"
+  },
+  {
+   "uri": "textures/cloth_plain_cream.png",
+   "mimeType": "image/png",
+   "name": "cloth_plain_cream.png"
+  },
+  {
+   "uri": "textures/wood_n.png",
+   "mimeType": "image/png",
+   "name": "wood_n.png"
+  },
+  {
+   "uri": "textures/wood.png",
+   "mimeType": "image/png",
+   "name": "wood.png"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 10668,
+   "type": "VEC3",
+   "min": [
+    -0.15099,
+    0.42,
+    0.21016
+   ],
+   "max": [
+    -0.01901,
+    2.57,
+    1.70984
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 10668,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 10668,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 60864,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 361,
+   "type": "VEC3",
+   "min": [
+    -0.122,
+    2.548,
+    0.028
+   ],
+   "max": [
+    -0.058,
+    2.612,
+    1.88
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 361,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 361,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5125,
+   "count": 1752,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 128016,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 128016,
+   "byteLength": 128016,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 256032,
+   "byteLength": 85344,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 341376,
+   "byteLength": 243456,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 584832,
+   "byteLength": 4332,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 589164,
+   "byteLength": 4332,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 593496,
+   "byteLength": 2888,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 596384,
+   "byteLength": 7008,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "ROOM_Curtains_01.bin",
+   "byteLength": 603392
+  }
+ ]
+}

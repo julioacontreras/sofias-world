@@ -1,0 +1,262 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_room.py"
+ },
+ "extensionsUsed": [
+  "KHR_materials_emissive_strength"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "ROOM_Bed_01"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ROOM_Bed_01",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "material": 0,
+     "indices": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "material": 1,
+     "indices": 7
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "MAT_Room_wood",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.6,
+    "baseColorFactor": [
+     0.8963,
+     0.6939,
+     0.4793,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 1
+    }
+   },
+   "normalTexture": {
+    "index": 0
+   }
+  },
+  {
+   "name": "MAT_Room_sheet",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     0.956,
+     0.8879,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 3
+    }
+   },
+   "normalTexture": {
+    "index": 2
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  }
+ ],
+ "images": [
+  {
+   "uri": "textures/wood_n.png",
+   "mimeType": "image/png",
+   "name": "wood_n.png"
+  },
+  {
+   "uri": "textures/wood.png",
+   "mimeType": "image/png",
+   "name": "wood.png"
+  },
+  {
+   "uri": "textures/cloth_plain_cream_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_plain_cream_n.png"
+  },
+  {
+   "uri": "textures/cloth_plain_cream.png",
+   "mimeType": "image/png",
+   "name": "cloth_plain_cream.png"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 2152,
+   "type": "VEC3",
+   "min": [
+    -1.952,
+    0,
+    0.42
+   ],
+   "max": [
+    -0.125,
+    1.09,
+    1.5
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 2152,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 2152,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 8364,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 40,
+   "type": "VEC3",
+   "min": [
+    -1.9,
+    0.27,
+    0.52
+   ],
+   "max": [
+    -0.24,
+    0.46,
+    1.4
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 40,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 40,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5125,
+   "count": 84,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 25824,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 25824,
+   "byteLength": 25824,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 51648,
+   "byteLength": 17216,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 68864,
+   "byteLength": 33456,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 102320,
+   "byteLength": 480,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 102800,
+   "byteLength": 480,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 103280,
+   "byteLength": 320,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 103600,
+   "byteLength": 336,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "ROOM_Bed_01.bin",
+   "byteLength": 103936
+  }
+ ]
+}

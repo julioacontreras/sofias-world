@@ -1,0 +1,26 @@
+build/
+CMakeUserPresets.json
+compile_commands.json
+.cache/
+.DS_Store
+.idea/
+.vscode/
+.vs/
+*.swp
+Testing/
+
+# Downloaded Slang compiler (see cmake/EngineSlang.cmake)
+third_party/slang/
+# Downloaded stable-diffusion.cpp source (see cmake/EngineImageGen.cmake)
+third_party/stable-diffusion.cpp/
+docs/
+# Claude Code agent worktrees
+.claude/worktrees/
+
+# Caches written at run time, and saved games and settings (packaged builds save in the user's folder).
+game/baked/
+game/saves/
+
+# Packages built by tools/packaging/package.sh
+dist/
+__pycache__/

@@ -1,0 +1,157 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_room.py"
+ },
+ "extensionsUsed": [
+  "KHR_materials_emissive_strength"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "ROOM_Pouf_Big_01"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ROOM_Pouf_Big_01",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "material": 0,
+     "indices": 3
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "MAT_Room_patches",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 1
+    }
+   },
+   "normalTexture": {
+    "index": 0
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  }
+ ],
+ "images": [
+  {
+   "uri": "textures/patches_n.png",
+   "mimeType": "image/png",
+   "name": "patches_n.png"
+  },
+  {
+   "uri": "textures/patches.png",
+   "mimeType": "image/png",
+   "name": "patches.png"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 2410,
+   "type": "VEC3",
+   "min": [
+    -0.46681,
+    0.0,
+    -0.4761
+   ],
+   "max": [
+    0.46681,
+    0.29932,
+    0.4761
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 2410,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 2410,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 12000,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 28920,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 28920,
+   "byteLength": 28920,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 57840,
+   "byteLength": 19280,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 77120,
+   "byteLength": 48000,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "ROOM_Pouf_Big_01.bin",
+   "byteLength": 125120
+  }
+ ]
+}

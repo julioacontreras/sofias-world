@@ -1,0 +1,405 @@
+{
+ "name": "firework_ring",
+ "emitters": [
+  {
+   "name": "flash",
+   "shape": {
+    "type": "point"
+   },
+   "spawn": {
+    "rate": 0,
+    "bursts": [
+     {
+      "time": 0,
+      "count": 1
+     }
+    ],
+    "loop": false,
+    "duration": 0.1,
+    "max_particles": 1
+   },
+   "motion": {
+    "lifetime": 0.55,
+    "speed": 0
+   },
+   "appearance": {
+    "size": 34,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "opacity": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "emissive_intensity": 5
+   },
+   "render": {
+    "texture": "magic_glow",
+    "soft_fade": 0
+   }
+  },
+  {
+   "name": "rays",
+   "shape": {
+    "type": "sphere",
+    "radius": 0.6,
+    "thickness": 0
+   },
+   "spawn": {
+    "rate": 0,
+    "bursts": [
+     {
+      "time": 0,
+      "count": 200
+     }
+    ],
+    "loop": false,
+    "duration": 0.1,
+    "max_particles": 200
+   },
+   "motion": {
+    "lifetime": [
+     1.9,
+     2.7
+    ],
+    "speed": [
+     27,
+     29
+    ],
+    "gravity": 0.16,
+    "drag": 1.15
+   },
+   "appearance": {
+    "size": [
+     0.5,
+     0.8
+    ],
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "opacity": [
+     [
+      0,
+      1
+     ],
+     [
+      0.6,
+      0.9
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "emissive": [
+     [
+      0,
+      1.6
+     ],
+     [
+      0.3,
+      1
+     ],
+     [
+      1,
+      0.45
+     ]
+    ],
+    "emissive_intensity": 6,
+    "color_variation": 0.35
+   },
+   "render": {
+    "mode": "stretched",
+    "stretch": 0.34,
+    "texture": "spark",
+    "soft_fade": 0
+   }
+  },
+  {
+   "name": "trails",
+   "shape": {
+    "type": "point"
+   },
+   "spawn": {
+    "rate": 0,
+    "bursts": [
+     {
+      "time": 0,
+      "count": 2
+     }
+    ],
+    "loop": false,
+    "duration": 0.1,
+    "max_particles": 2
+   },
+   "motion": {
+    "lifetime": 2.7,
+    "speed": 0,
+    "gravity": 0.06
+   },
+   "appearance": {
+    "size": [
+     43.25699049863773,
+     47.908279799566515
+    ],
+    "size_over_life": [
+     [
+      0.0,
+      0.02
+     ],
+     [
+      0.14285714285714285,
+      0.388
+     ],
+     [
+      0.2857142857142857,
+      0.623
+     ],
+     [
+      0.42857142857142855,
+      0.775
+     ],
+     [
+      0.5714285714285714,
+      0.872
+     ],
+     [
+      0.7142857142857143,
+      0.934
+     ],
+     [
+      0.8571428571428571,
+      0.974
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "opacity": [
+     [
+      0,
+      1
+     ],
+     [
+      0.45,
+      0.85
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "emissive_intensity": 3.2
+   },
+   "render": {
+    "texture": "effects/bouquet.png",
+    "soft_fade": 0
+   }
+  },
+  {
+   "name": "glow",
+   "shape": {
+    "type": "point"
+   },
+   "spawn": {
+    "rate": 0,
+    "bursts": [
+     {
+      "time": 0,
+      "count": 1
+     }
+    ],
+    "loop": false,
+    "duration": 0.1,
+    "max_particles": 1
+   },
+   "motion": {
+    "lifetime": 2.2,
+    "speed": 0
+   },
+   "appearance": {
+    "size": 69.76933951393181,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "opacity": [
+     [
+      0,
+      0.3
+     ],
+     [
+      0.4,
+      0.16
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   },
+   "render": {
+    "texture": "soft_circle",
+    "soft_fade": 0
+   }
+  },
+  {
+   "name": "smoke",
+   "shape": {
+    "type": "sphere",
+    "radius": 13.953867902786364
+   },
+   "spawn": {
+    "rate": 0,
+    "bursts": [
+     {
+      "time": 0.5,
+      "count": 9
+     }
+    ],
+    "loop": false,
+    "duration": 1,
+    "max_particles": 9
+   },
+   "motion": {
+    "lifetime": [
+     4,
+     6
+    ],
+    "speed": [
+     0.5,
+     2
+    ],
+    "velocity": [
+     1.5,
+     0,
+     0
+    ]
+   },
+   "appearance": {
+    "size": [
+     16,
+     28
+    ],
+    "size_over_life": [
+     [
+      0,
+      0.7
+     ],
+     [
+      1,
+      1.5
+     ]
+    ],
+    "spin": [
+     -6,
+     6
+    ],
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "opacity": [
+     [
+      0,
+      0
+     ],
+     [
+      0.25,
+      0.05
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   },
+   "render": {
+    "texture": "smoke",
+    "soft_fade": 0
+   }
+  },
+  {
+   "name": "heart",
+   "shape": {
+    "type": "sphere",
+    "radius": 0.4,
+    "thickness": 0
+   },
+   "spawn": {
+    "rate": 0,
+    "bursts": [
+     {
+      "time": 0,
+      "count": 110
+     }
+    ],
+    "loop": false,
+    "duration": 0.1,
+    "max_particles": 110
+   },
+   "motion": {
+    "lifetime": [
+     1.5,
+     2.1
+    ],
+    "speed": [
+     9,
+     11
+    ],
+    "gravity": 0.14,
+    "drag": 1.15
+   },
+   "appearance": {
+    "size": [
+     0.4,
+     0.6
+    ],
+    "color": [
+     1,
+     0.8,
+     0.45
+    ],
+    "opacity": [
+     [
+      0,
+      1
+     ],
+     [
+      0.6,
+      0.9
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "emissive_intensity": 5
+   },
+   "render": {
+    "mode": "stretched",
+    "stretch": 0.34,
+    "texture": "spark",
+    "soft_fade": 0
+   }
+  }
+ ]
+}

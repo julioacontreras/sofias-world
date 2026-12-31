@@ -1,0 +1,44 @@
+{
+ "name": "night",
+ "emitters": [
+  {
+   "name": "sky",
+   "local_space": true,
+   "shape": {
+    "type": "point"
+   },
+   "spawn": {
+    "rate": 0,
+    "bursts": [
+     {
+      "time": 0,
+      "count": 1
+     }
+    ],
+    "loop": false,
+    "duration": 600,
+    "max_particles": 1
+   },
+   "motion": {
+    "lifetime": 600,
+    "speed": 0
+   },
+   "appearance": {
+    "size": 1000,
+    "rotation": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "emissive_intensity": 1
+   },
+   "render": {
+    "texture": "effects/night_sky.png",
+    "blend": "alpha",
+    "soft_fade": 0,
+    "camera_fade": 0
+   }
+  }
+ ]
+}

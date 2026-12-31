@@ -1,0 +1,69 @@
+{
+ "name": "rocket",
+ "emitters": [
+  {
+   "name": "tail",
+   "shape": {
+    "type": "cone",
+    "angle": 12,
+    "radius": 0.15
+   },
+   "spawn": {
+    "rate": 170,
+    "loop": true,
+    "max_particles": 400
+   },
+   "motion": {
+    "lifetime": [
+     0.5,
+     1.2
+    ],
+    "speed": [
+     -5,
+     -1
+    ],
+    "gravity": 0.25,
+    "drag": 0.8
+   },
+   "appearance": {
+    "size": [
+     0.35,
+     0.7
+    ],
+    "color": [
+     [
+      0,
+      [
+       1,
+       0.9,
+       0.75
+      ]
+     ],
+     [
+      1,
+      [
+       1,
+       0.5,
+       0.45
+      ]
+     ]
+    ],
+    "opacity": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "emissive_intensity": 5
+   },
+   "render": {
+    "texture": "magic_glow",
+    "soft_fade": 0
+   }
+  }
+ ]
+}

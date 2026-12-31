@@ -1,0 +1,559 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_room.py"
+ },
+ "extensionsUsed": [
+  "KHR_materials_emissive_strength"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "ROOM_Quilt_01"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ROOM_Quilt_01",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "material": 0,
+     "indices": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "material": 1,
+     "indices": 7
+    },
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "material": 2,
+     "indices": 11
+    },
+    {
+     "attributes": {
+      "POSITION": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+     },
+     "material": 3,
+     "indices": 15
+    },
+    {
+     "attributes": {
+      "POSITION": 16,
+      "NORMAL": 17,
+      "TEXCOORD_0": 18
+     },
+     "material": 4,
+     "indices": 19
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "MAT_Room_patches",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 1
+    }
+   },
+   "normalTexture": {
+    "index": 0
+   }
+  },
+  {
+   "name": "MAT_Room_sheet",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     0.956,
+     0.8879,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 3
+    }
+   },
+   "normalTexture": {
+    "index": 2
+   }
+  },
+  {
+   "name": "MAT_Room_gingham_yellow",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 5
+    }
+   },
+   "normalTexture": {
+    "index": 4
+   }
+  },
+  {
+   "name": "MAT_Room_gingham_pink",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 7
+    }
+   },
+   "normalTexture": {
+    "index": 6
+   }
+  },
+  {
+   "name": "MAT_Room_felt_blue",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     0.2086,
+     0.3813,
+     0.7011,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 3
+    }
+   },
+   "normalTexture": {
+    "index": 2
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  },
+  {
+   "sampler": 0,
+   "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
+  },
+  {
+   "sampler": 0,
+   "source": 6
+  },
+  {
+   "sampler": 0,
+   "source": 7
+  }
+ ],
+ "images": [
+  {
+   "uri": "textures/patches_n.png",
+   "mimeType": "image/png",
+   "name": "patches_n.png"
+  },
+  {
+   "uri": "textures/patches.png",
+   "mimeType": "image/png",
+   "name": "patches.png"
+  },
+  {
+   "uri": "textures/cloth_plain_cream_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_plain_cream_n.png"
+  },
+  {
+   "uri": "textures/cloth_plain_cream.png",
+   "mimeType": "image/png",
+   "name": "cloth_plain_cream.png"
+  },
+  {
+   "uri": "textures/cloth_gingham_yellow_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_gingham_yellow_n.png"
+  },
+  {
+   "uri": "textures/cloth_gingham_yellow.png",
+   "mimeType": "image/png",
+   "name": "cloth_gingham_yellow.png"
+  },
+  {
+   "uri": "textures/cloth_gingham_pink_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_gingham_pink_n.png"
+  },
+  {
+   "uri": "textures/cloth_gingham_pink.png",
+   "mimeType": "image/png",
+   "name": "cloth_gingham_pink.png"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 10573,
+   "type": "VEC3",
+   "min": [
+    -2.29512,
+    0.02367,
+    0.20656
+   ],
+   "max": [
+    -0.79396,
+    0.77035,
+    1.73905
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 10573,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 10573,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 62208,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 10573,
+   "type": "VEC3",
+   "min": [
+    -2.2936,
+    0.01714,
+    0.2085
+   ],
+   "max": [
+    -0.79526,
+    0.75303,
+    1.7385
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 10573,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 10573,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5125,
+   "count": 62208,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 1441,
+   "type": "VEC3",
+   "min": [
+    -1.12615,
+    0.09337,
+    0.40112
+   ],
+   "max": [
+    -0.78871,
+    0.80005,
+    1.55199
+   ]
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 1441,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 1441,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5125,
+   "count": 7680,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5126,
+   "count": 2398,
+   "type": "VEC3",
+   "min": [
+    -1.13476,
+    0.10835,
+    0.40685
+   ],
+   "max": [
+    -0.77938,
+    0.76405,
+    1.53428
+   ]
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5126,
+   "count": 2398,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 14,
+   "componentType": 5126,
+   "count": 2398,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 15,
+   "componentType": 5125,
+   "count": 12960,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 16,
+   "componentType": 5126,
+   "count": 3091,
+   "type": "VEC3",
+   "min": [
+    -2.30739,
+    0.01157,
+    0.19431
+   ],
+   "max": [
+    -0.94681,
+    0.36481,
+    1.74994
+   ]
+  },
+  {
+   "bufferView": 17,
+   "componentType": 5126,
+   "count": 3091,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 18,
+   "componentType": 5126,
+   "count": 3091,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 19,
+   "componentType": 5125,
+   "count": 16800,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 126876,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 126876,
+   "byteLength": 126876,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 253752,
+   "byteLength": 84584,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 338336,
+   "byteLength": 248832,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 587168,
+   "byteLength": 126876,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 714044,
+   "byteLength": 126876,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 840920,
+   "byteLength": 84584,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 925504,
+   "byteLength": 248832,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1174336,
+   "byteLength": 17292,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1191628,
+   "byteLength": 17292,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1208920,
+   "byteLength": 11528,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1220448,
+   "byteLength": 30720,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1251168,
+   "byteLength": 28776,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1279944,
+   "byteLength": 28776,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1308720,
+   "byteLength": 19184,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1327904,
+   "byteLength": 51840,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1379744,
+   "byteLength": 37092,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1416836,
+   "byteLength": 37092,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1453928,
+   "byteLength": 24728,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1478656,
+   "byteLength": 67200,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "ROOM_Quilt_01.bin",
+   "byteLength": 1545856
+  }
+ ]
+}

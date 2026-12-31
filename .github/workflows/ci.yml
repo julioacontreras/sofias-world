@@ -1,0 +1,86 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools (macOS)
+        if: runner.os == 'macOS'
+        run: brew install ninja conan
+
+      # Precompiled .metallib shaders start faster; without the Metal toolchain the game compiles
+      # the .metal sources when it starts (slower first launch, same result).
+      - name: Metal toolchain (macOS)
+        if: runner.os == 'macOS'
+        continue-on-error: true
+        run: xcodebuild -downloadComponent MetalToolchain
+
+      - name: Install tools (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ninja-build python3-pip libvulkan-dev mesa-vulkan-drivers
+          pip install --break-system-packages conan
+
+      - name: Conan profile
+        run: conan profile detect
+
+      - name: Cache Conan packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.conan2/p
+          key: conan-${{ matrix.os }}-${{ hashFiles('conanfile.py') }}
+
+      - name: Conan install
+        run: >
+          conan install . -s build_type=Release -s compiler.cppstd=20
+          --build=missing -c tools.system.package_manager:mode=install
+          -c tools.system.package_manager:sudo=True
+
+      # macOS draws with Metal only: the Vulkan backend would link Homebrew's loader.
+      - name: Configure
+        run: cmake --preset ci ${{ runner.os == 'macOS' && '-DENGINE_ENABLE_VULKAN=OFF' || '' }}
+
+      - name: Build
+        run: cmake --build --preset ci
+
+      - name: Test
+        run: ctest --preset ci
+
+      # libktx's static library also contains lib/etcdec.cxx (Ericsson ETC decoder), which is not
+      # open source. The engine never calls the OpenGL upload path that references it, so the
+      # linker drops it; fail if it is ever linked in. See THIRD_PARTY_NOTICES.md (KTX-Software).
+      - name: Check that no Ericsson ETC decoder code is linked
+        run: |
+          if nm build/Release/engine/engine | grep -E 'decompressBlockETC|ktxUnpackETC|readCompressParams|setupAlphaTable'; then
+            echo "::error::The engine binary contains libktx etcdec symbols (non-open-source Ericsson code)"
+            exit 1
+          fi
+
+      # The sounds are not in the repository (game/SOUNDS.md): the package gets the stand-ins.
+      - name: Stand-in sounds
+        run: python3 -I tools/generate_sounds.py
+
+      - name: Package and run the package headless
+        run: |
+          pkg=$(tools/packaging/package.sh build/Release ci "$RUNNER_TEMP/dist" | tail -1)
+          tools/packaging/smoke_test.sh "$pkg" "$RUNNER_TEMP/game.png"
+
+      - name: Upload screenshot
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: headless-game-${{ runner.os }}
+          path: ${{ runner.temp }}/game.png
+          if-no-files-found: ignore

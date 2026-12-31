@@ -1,0 +1,141 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_room.py"
+ },
+ "extensionsUsed": [
+  "KHR_materials_emissive_strength"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "ROOM_Flame_01"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ROOM_Flame_01",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "material": 0,
+     "indices": 3
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "MAT_Room_flame",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 1,
+    "baseColorFactor": [
+     1,
+     0.6,
+     0.2,
+     1
+    ]
+   },
+   "emissiveFactor": [
+    1,
+    0.62,
+    0.22
+   ],
+   "extensions": {
+    "KHR_materials_emissive_strength": {
+     "emissiveStrength": 9
+    }
+   }
+  }
+ ],
+ "textures": [],
+ "images": [],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 103,
+   "type": "VEC3",
+   "min": [
+    -0.015,
+    0.068,
+    -0.01462
+   ],
+   "max": [
+    0.015,
+    0.13,
+    0.01462
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 103,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 103,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 336,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 1236,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1236,
+   "byteLength": 1236,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 2472,
+   "byteLength": 824,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 3296,
+   "byteLength": 1344,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "ROOM_Flame_01.bin",
+   "byteLength": 4640
+  }
+ ]
+}

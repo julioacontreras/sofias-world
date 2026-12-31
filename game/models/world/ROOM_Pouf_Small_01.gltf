@@ -1,0 +1,880 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_room.py"
+ },
+ "extensionsUsed": [
+  "KHR_materials_emissive_strength"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "ROOM_Pouf_Small_01"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ROOM_Pouf_Small_01",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "material": 0,
+     "indices": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "material": 1,
+     "indices": 7
+    },
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "material": 2,
+     "indices": 11
+    },
+    {
+     "attributes": {
+      "POSITION": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+     },
+     "material": 3,
+     "indices": 15
+    },
+    {
+     "attributes": {
+      "POSITION": 16,
+      "NORMAL": 17,
+      "TEXCOORD_0": 18
+     },
+     "material": 4,
+     "indices": 19
+    },
+    {
+     "attributes": {
+      "POSITION": 20,
+      "NORMAL": 21,
+      "TEXCOORD_0": 22
+     },
+     "material": 5,
+     "indices": 23
+    },
+    {
+     "attributes": {
+      "POSITION": 24,
+      "NORMAL": 25,
+      "TEXCOORD_0": 26
+     },
+     "material": 6,
+     "indices": 27
+    },
+    {
+     "attributes": {
+      "POSITION": 28,
+      "NORMAL": 29,
+      "TEXCOORD_0": 30
+     },
+     "material": 7,
+     "indices": 31
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "MAT_Room_gingham_yellow",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 1
+    }
+   },
+   "normalTexture": {
+    "index": 0
+   }
+  },
+  {
+   "name": "MAT_Room_flowers_sage",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 3
+    }
+   },
+   "normalTexture": {
+    "index": 2
+   }
+  },
+  {
+   "name": "MAT_Room_gingham_pink",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 5
+    }
+   },
+   "normalTexture": {
+    "index": 4
+   }
+  },
+  {
+   "name": "MAT_Room_felt_blue",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     0.2086,
+     0.3813,
+     0.7011,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 7
+    }
+   },
+   "normalTexture": {
+    "index": 6
+   }
+  },
+  {
+   "name": "MAT_Room_patches",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 9
+    }
+   },
+   "normalTexture": {
+    "index": 8
+   }
+  },
+  {
+   "name": "MAT_Room_flowers_pink",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 11
+    }
+   },
+   "normalTexture": {
+    "index": 10
+   }
+  },
+  {
+   "name": "MAT_Room_stripes_blue",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1
+    ],
+    "baseColorTexture": {
+     "index": 13
+    }
+   },
+   "normalTexture": {
+    "index": 12
+   }
+  },
+  {
+   "name": "MAT_Room_pink",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.62,
+    "baseColorFactor": [
+     0.807,
+     0.2705,
+     0.3613,
+     1
+    ]
+   },
+   "normalTexture": {
+    "index": 14
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  },
+  {
+   "sampler": 0,
+   "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
+  },
+  {
+   "sampler": 0,
+   "source": 6
+  },
+  {
+   "sampler": 0,
+   "source": 7
+  },
+  {
+   "sampler": 0,
+   "source": 8
+  },
+  {
+   "sampler": 0,
+   "source": 9
+  },
+  {
+   "sampler": 0,
+   "source": 10
+  },
+  {
+   "sampler": 0,
+   "source": 11
+  },
+  {
+   "sampler": 0,
+   "source": 12
+  },
+  {
+   "sampler": 0,
+   "source": 13
+  },
+  {
+   "sampler": 0,
+   "source": 14
+  }
+ ],
+ "images": [
+  {
+   "uri": "textures/cloth_gingham_yellow_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_gingham_yellow_n.png"
+  },
+  {
+   "uri": "textures/cloth_gingham_yellow.png",
+   "mimeType": "image/png",
+   "name": "cloth_gingham_yellow.png"
+  },
+  {
+   "uri": "textures/cloth_flowers_sage_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_flowers_sage_n.png"
+  },
+  {
+   "uri": "textures/cloth_flowers_sage.png",
+   "mimeType": "image/png",
+   "name": "cloth_flowers_sage.png"
+  },
+  {
+   "uri": "textures/cloth_gingham_pink_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_gingham_pink_n.png"
+  },
+  {
+   "uri": "textures/cloth_gingham_pink.png",
+   "mimeType": "image/png",
+   "name": "cloth_gingham_pink.png"
+  },
+  {
+   "uri": "textures/cloth_plain_cream_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_plain_cream_n.png"
+  },
+  {
+   "uri": "textures/cloth_plain_cream.png",
+   "mimeType": "image/png",
+   "name": "cloth_plain_cream.png"
+  },
+  {
+   "uri": "textures/patches_n.png",
+   "mimeType": "image/png",
+   "name": "patches_n.png"
+  },
+  {
+   "uri": "textures/patches.png",
+   "mimeType": "image/png",
+   "name": "patches.png"
+  },
+  {
+   "uri": "textures/cloth_flowers_pink_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_flowers_pink_n.png"
+  },
+  {
+   "uri": "textures/cloth_flowers_pink.png",
+   "mimeType": "image/png",
+   "name": "cloth_flowers_pink.png"
+  },
+  {
+   "uri": "textures/cloth_stripes_blue_n.png",
+   "mimeType": "image/png",
+   "name": "cloth_stripes_blue_n.png"
+  },
+  {
+   "uri": "textures/cloth_stripes_blue.png",
+   "mimeType": "image/png",
+   "name": "cloth_stripes_blue.png"
+  },
+  {
+   "uri": "textures/paint_n.png",
+   "mimeType": "image/png",
+   "name": "paint_n.png"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 482,
+   "type": "VEC3",
+   "min": [
+    -0.18385,
+    0.0,
+    -0.18385
+   ],
+   "max": [
+    0.26337,
+    0.16772,
+    0.26337
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 482,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 482,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 2400,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3",
+   "min": [
+    0.0,
+    0.0,
+    -0.26337
+   ],
+   "max": [
+    0.18385,
+    0.16772,
+    -0.0
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5125,
+   "count": 1200,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3",
+   "min": [
+    -0.18385,
+    0.0,
+    -0.26337
+   ],
+   "max": [
+    0.0,
+    0.16772,
+    -0.0
+   ]
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5125,
+   "count": 1200,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3",
+   "min": [
+    -0.26337,
+    0.0,
+    -0.18385
+   ],
+   "max": [
+    -0.0,
+    0.16772,
+    -0.0
+   ]
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 14,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 15,
+   "componentType": 5125,
+   "count": 1200,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 16,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3",
+   "min": [
+    -0.26337,
+    0.0,
+    -0.0
+   ],
+   "max": [
+    -0.0,
+    0.16772,
+    0.18385
+   ]
+  },
+  {
+   "bufferView": 17,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 18,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 19,
+   "componentType": 5125,
+   "count": 1200,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 20,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3",
+   "min": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    0.18385,
+    0.16772,
+    0.26337
+   ]
+  },
+  {
+   "bufferView": 21,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 22,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 23,
+   "componentType": 5125,
+   "count": 1200,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 24,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3",
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    0.26337,
+    0.16772,
+    0.18385
+   ]
+  },
+  {
+   "bufferView": 25,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 26,
+   "componentType": 5126,
+   "count": 241,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 27,
+   "componentType": 5125,
+   "count": 1200,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 28,
+   "componentType": 5126,
+   "count": 131,
+   "type": "VEC3",
+   "min": [
+    -0.03,
+    0.0935,
+    -0.02954
+   ],
+   "max": [
+    0.03,
+    0.1145,
+    0.02954
+   ]
+  },
+  {
+   "bufferView": 29,
+   "componentType": 5126,
+   "count": 131,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 30,
+   "componentType": 5126,
+   "count": 131,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 31,
+   "componentType": 5125,
+   "count": 324,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 5784,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 5784,
+   "byteLength": 5784,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 11568,
+   "byteLength": 3856,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 15424,
+   "byteLength": 9600,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 25024,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 27916,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 30808,
+   "byteLength": 1928,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 32736,
+   "byteLength": 4800,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 37536,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 40428,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 43320,
+   "byteLength": 1928,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 45248,
+   "byteLength": 4800,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 50048,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 52940,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 55832,
+   "byteLength": 1928,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 57760,
+   "byteLength": 4800,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 62560,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 65452,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 68344,
+   "byteLength": 1928,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 70272,
+   "byteLength": 4800,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 75072,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 77964,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 80856,
+   "byteLength": 1928,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 82784,
+   "byteLength": 4800,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 87584,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 90476,
+   "byteLength": 2892,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 93368,
+   "byteLength": 1928,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 95296,
+   "byteLength": 4800,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 100096,
+   "byteLength": 1572,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 101668,
+   "byteLength": 1572,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 103240,
+   "byteLength": 1048,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 104288,
+   "byteLength": 1296,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "ROOM_Pouf_Small_01.bin",
+   "byteLength": 105584
+  }
+ ]
+}

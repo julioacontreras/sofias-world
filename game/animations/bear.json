@@ -1,0 +1,43 @@
+{
+  "parameters": {
+    "speed": { "type": "float", "default": 0 },
+    "grounded": { "type": "bool", "default": true },
+    "sit": { "type": "bool", "default": true },
+    "lift": { "type": "trigger" },
+    "jump": { "type": "trigger" }
+  },
+  "start": "sit",
+  "states": {
+    "sit": {"clip": "sit"},
+    "sit_down": {"clip": "sit_down", "loop": false},
+    "lift": {"clip": "lift", "loop": false},
+    "stand_up": {"clip": "stand_up", "loop": false},
+    "idle": {"clip": "idle"},
+    "move": {"blend": {"parameter": "speed", "clips": [{"clip": "walk", "at": 1.1}, {"clip": "run", "at": 2.6}]}},
+    "jump_start": {"clip": "jump_start", "loop": false},
+    "fall": {"clip": "fall"},
+    "land": {"clip": "land", "loop": false}
+  },
+  "transitions": [
+    {"from": "sit", "to": "lift", "when": [["lift"]], "duration": 0.2},
+    {"from": "lift", "to": "stand_up", "when": [["sit", "==", false]], "exit_time": 0.98, "duration": 0.15},
+    {"from": "stand_up", "to": "idle", "when": [["sit", "==", false]], "exit_time": 0.97, "duration": 0.15},
+    {"from": "idle", "to": "sit_down", "when": [["sit", "==", true]], "duration": 0.2},
+    {"from": "sit_down", "to": "sit", "when": [["sit", "==", true]], "exit_time": 0.97, "duration": 0.15},
+    {"from": "sit_down", "to": "stand_up", "when": [["sit", "==", false]], "duration": 0.3},
+    {"from": "idle", "to": "jump_start", "when": [["jump"]], "duration": 0.08},
+    {"from": "move", "to": "jump_start", "when": [["jump"]], "duration": 0.08},
+    {"from": "land", "to": "jump_start", "when": [["jump"]], "duration": 0.08},
+    {"from": "fall", "to": "jump_start", "when": [["jump"]], "duration": 0.08},
+    {"from": "idle", "to": "fall", "when": [["grounded", "==", false]], "duration": 0.2},
+    {"from": "move", "to": "fall", "when": [["grounded", "==", false]], "duration": 0.2},
+    {"from": "land", "to": "fall", "when": [["grounded", "==", false]], "duration": 0.2},
+    {"from": "jump_start", "to": "land", "when": [["grounded", "==", true]], "duration": 0.08},
+    {"from": "jump_start", "to": "fall", "when": [["grounded", "==", false]], "exit_time": 1.0, "duration": 0.15},
+    {"from": "fall", "to": "land", "when": [["grounded", "==", true]], "duration": 0.07},
+    {"from": "land", "to": "move", "when": [["speed", ">", 0.12]], "duration": 0.2, "exit_time": 0.45},
+    {"from": "land", "to": "idle", "when": [["speed", "<=", 0.12]], "exit_time": 0.92, "duration": 0.2},
+    {"from": "idle", "to": "move", "when": [["speed", ">", 0.12]], "duration": 0.25},
+    {"from": "move", "to": "idle", "when": [["speed", "<=", 0.12]], "duration": 0.3}
+  ]
+}

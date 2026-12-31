@@ -1,0 +1,16 @@
+{
+  "name": "Sofia's World",
+  "saves": "user",
+  "start_scene": "scenes/menu.json",
+  "window": { "title": "Sofia's World", "width": 1280, "height": 720 },
+  "render": { "anti_aliasing": "taa", "vsync": true, "show_debug_overlay": false },
+  "audio": { "master": 1, "music": 0.6, "sfx": 0.9, "ambient": 0.5 },
+  "ui": {
+    "fonts": {
+      "hand": { "file": "fonts/Neucha.ttf", "sizes": [40, 80] },
+      "round": { "file": "fonts/Nunito-SemiBold.ttf", "sizes": [20, 40] },
+      "round_bold": { "file": "fonts/Nunito-Bold.ttf", "sizes": [30, 60] }
+    },
+    "images": "ui"
+  }
+}

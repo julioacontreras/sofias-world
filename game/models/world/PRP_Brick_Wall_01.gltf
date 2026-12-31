@@ -1,0 +1,342 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_gate.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "PRP_Brick_Wall_01"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "PRP_Brick_Wall_01",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 3,
+      "NORMAL": 4,
+      "TEXCOORD_0": 5
+     },
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 6,
+      "NORMAL": 7,
+      "TEXCOORD_0": 8
+     },
+     "material": 2
+    },
+    {
+     "attributes": {
+      "POSITION": 9,
+      "NORMAL": 10,
+      "TEXCOORD_0": 11
+     },
+     "material": 3
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "MAT_Gate_blue",
+   "doubleSided": true,
+   "normalTexture": {
+    "index": 0
+   },
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.3,
+    "baseColorFactor": [
+     0.1877,
+     0.3349,
+     0.761,
+     1
+    ]
+   }
+  },
+  {
+   "name": "MAT_Gate_yellow",
+   "doubleSided": true,
+   "normalTexture": {
+    "index": 0
+   },
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.3,
+    "baseColorFactor": [
+     0.9,
+     0.56,
+     0.12,
+     1
+    ]
+   }
+  },
+  {
+   "name": "MAT_Gate_pink",
+   "doubleSided": true,
+   "normalTexture": {
+    "index": 0
+   },
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.3,
+    "baseColorFactor": [
+     0.8146,
+     0.2215,
+     0.3247,
+     1
+    ]
+   }
+  },
+  {
+   "name": "MAT_Gate_mint",
+   "doubleSided": true,
+   "normalTexture": {
+    "index": 0
+   },
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.3,
+    "baseColorFactor": [
+     0.2215,
+     0.6294,
+     0.5841,
+     1
+    ]
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "images": [
+  {
+   "uri": "textures/paint_n.png",
+   "mimeType": "image/png",
+   "name": "paint_n.png"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 3132,
+   "type": "VEC3",
+   "min": [
+    -0.372,
+    0.003,
+    -1.497
+   ],
+   "max": [
+    0.372,
+    1.87575,
+    1.497
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 3132,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 3132,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5126,
+   "count": 1692,
+   "type": "VEC3",
+   "min": [
+    -0.372,
+    0.003,
+    -1.497
+   ],
+   "max": [
+    0.372,
+    1.87575,
+    1.497
+   ]
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 1692,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 1692,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 168,
+   "type": "VEC3",
+   "min": [
+    -0.372,
+    0.45299999999999996,
+    -1.497
+   ],
+   "max": [
+    0.372,
+    1.347,
+    1.497
+   ]
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5126,
+   "count": 168,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 168,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 1608,
+   "type": "VEC3",
+   "min": [
+    -0.372,
+    0.45299999999999996,
+    -1.497
+   ],
+   "max": [
+    0.372,
+    1.87575,
+    0.747
+   ]
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 1608,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5126,
+   "count": 1608,
+   "type": "VEC2"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 37584,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 37584,
+   "byteLength": 37584,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 75168,
+   "byteLength": 25056,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 100224,
+   "byteLength": 20304,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 120528,
+   "byteLength": 20304,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 140832,
+   "byteLength": 13536,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 154368,
+   "byteLength": 2016,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 156384,
+   "byteLength": 2016,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 158400,
+   "byteLength": 1344,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 159744,
+   "byteLength": 19296,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 179040,
+   "byteLength": 19296,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 198336,
+   "byteLength": 12864,
+   "target": 34962
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "PRP_Brick_Wall_01.bin",
+   "byteLength": 211200
+  }
+ ]
+}

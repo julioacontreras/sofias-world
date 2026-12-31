@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>org.engine3d.engine</string>
+    <key>CFBundleName</key>
+    <string>engine</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSCameraUsageDescription</key>
+    <string>To play with your body in front of the camera. Images are not stored or sent anywhere.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>To play with your voice. Sound is not stored or sent anywhere.</string>
+</dict>
+</plist>

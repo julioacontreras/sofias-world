@@ -1,0 +1,6 @@
+# The sounds (SOUNDS.md): not in the repository.
+assets/
+# The player's own poses, words and settings: never publish them.
+saves/
+baked/
+__pycache__/

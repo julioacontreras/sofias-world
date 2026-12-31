@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>@SW_APP_NAME@</string>
+    <key>CFBundleDisplayName</key>
+    <string>@SW_APP_NAME@</string>
+    <key>CFBundleIdentifier</key>
+    <string>io.github.sofiasworld</string>
+    <key>CFBundleExecutable</key>
+    <string>sofias-world</string>
+    <key>CFBundleIconFile</key>
+    <string>SofiasWorld</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>@SW_VERSION@</string>
+    <key>CFBundleVersion</key>
+    <string>@SW_VERSION@</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.kids-games</string>
+    <key>NSCameraUsageDescription</key>
+    <string>To play with your body in front of the camera. Images are not stored or sent anywhere.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>To play with your voice. Sound is not stored or sent anywhere.</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+</dict>
+</plist>
